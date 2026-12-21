@@ -30,7 +30,7 @@ jobs:
 
       # Installs pnpm globally
       - name: Install pnpm
-        run: npm i -g pnpm
+        run: npm i -g pnpm@7
 
       # Installs dependencies
       - name: Install dependencies
