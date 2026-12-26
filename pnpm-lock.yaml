@@ -20,7 +20,7 @@ specifiers:
   node-sass: 7.0.3
   sass-loader: 10.5.2
   vue: 2.7.14
-  vue-router: 4.1.6
+  vue-router: 4.6.5
   vue-template-compiler: 2.7.14
   vuex: 3.6.2
 
@@ -30,7 +30,7 @@ dependencies:
   bootstrap-vue: 2.23.1_vue@2.7.14
   core-js: 3.52.0
   vue: 2.7.14
-  vue-router: 4.1.6_vue@2.7.14
+  vue-router: 4.6.5_vue@2.7.14
   vuex: 3.6.2_vue@2.7.14
 
 devDependencies:
@@ -2358,8 +2358,8 @@ packages:
       - whiskers
     dev: true
 
-  /@vue/devtools-api/6.4.5:
-    resolution: {integrity: sha512-JD5fcdIuFxU4fQyXUu3w2KpAJHzTVdN+p4iOX2lMWSHMOoQdMAcpFLZzm9Z/2nmsoZ1a96QEhZ26e50xLBsgOQ==}
+  /@vue/devtools-api/6.6.4:
+    resolution: {integrity: sha512-sGhTPMuXqZ1rVOk32RylztWkfXTRhuS7vgAKv0zjqk8gbsHkJ7xfFf+jbySxt7tWObEJwyKaHMikV/WGDiQm8g==}
     dev: false
 
   /@vue/eslint-config-prettier/10.2.0_eslint@7.32.0:
@@ -12073,12 +12073,12 @@ packages:
     dev: true
     optional: true
 
-  /vue-router/4.1.6_vue@2.7.14:
-    resolution: {integrity: sha512-DYWYwsG6xNPmLq/FmZn8Ip+qrhFEzA14EI12MsMgVxvHFDYvlr4NXpVF5hrRH1wVcDP8fGi5F4rxuJSl8/r+EQ==}
+  /vue-router/4.6.5_vue@2.7.14:
+    resolution: {integrity: sha512-HBoGqixpB2ej1kI17NotdOatUdKIsi3yfOQ5vhwAhcoHk90+JtwtIy7MEeOqdPi1+npmQVMEu5F+Hvw+3TU48w==}
     peerDependencies:
-      vue: ^3.2.0
+      vue: ^3.5.0
     dependencies:
-      '@vue/devtools-api': 6.4.5
+      '@vue/devtools-api': 6.6.4
       vue: 2.7.14
     dev: false
 
