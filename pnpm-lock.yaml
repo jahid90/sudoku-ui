@@ -1,6 +1,7 @@
 lockfileVersion: 5.4
 
 specifiers:
+  '@babel/eslint-parser': 7.11.0
   '@vue/babel-preset-app': 4.5.19
   '@vue/cli-plugin-babel': 4.5.19
   '@vue/cli-plugin-eslint': 4.5.19
@@ -10,7 +11,6 @@ specifiers:
   '@vue/test-utils': 1.3.6
   axios: 1.23.0
   babel-core: 7.0.0-bridge.0
-  babel-eslint: 10.1.0
   babel-jest: 28.1.3
   bootstrap: 5.3.9
   bootstrap-vue: 2.23.1
@@ -34,6 +34,7 @@ dependencies:
   vuex: 3.6.2_vue@2.7.14
 
 devDependencies:
+  '@babel/eslint-parser': 7.11.0_eslint@7.32.0
   '@vue/babel-preset-app': 4.5.19_core-js@3.52.0+vue@2.7.14
   '@vue/cli-plugin-babel': 4.5.19_er43g6374phv6dawax6mny6by4
   '@vue/cli-plugin-eslint': 4.5.19_hyhmufahxcw27rqrflrkcet6tm
@@ -42,7 +43,6 @@ devDependencies:
   '@vue/eslint-config-prettier': 10.2.0_eslint@7.32.0
   '@vue/test-utils': 1.3.6_rhqkolmkwunxzlyyxxsuwaiuri
   babel-core: 7.0.0-bridge.0
-  babel-eslint: 10.1.0_eslint@7.32.0
   babel-jest: 28.1.3
   eslint: 7.32.0
   eslint-plugin-vue: 7.20.0_eslint@7.32.0
@@ -59,12 +59,6 @@ packages:
       '@node-ipc/js-queue': 2.0.3
       event-pubsub: 4.3.0
       js-message: 1.0.7
-    dev: true
-
-  /@babel/code-frame/7.10.4:
-    resolution: {integrity: sha512-vG6SvB6oYEhvgisZNFRmRCUkLz11c7rp+tbNTynGqc6mS1d5ATd/sGyV6W0KZZnXRKMTzZDRgQT3Ou9jhpAfUg==}
-    dependencies:
-      '@babel/highlight': 7.16.7
     dev: true
 
   /@babel/code-frame/7.12.11:
@@ -106,6 +100,19 @@ packages:
       source-map: 0.5.7
     transitivePeerDependencies:
       - supports-color
+    dev: true
+
+  /@babel/eslint-parser/7.11.0_eslint@7.32.0:
+    resolution: {integrity: sha512-dJDM2Pc01D9TwKL3Mmz2xgVF9X953RBHq9H4gywbN1q8MrfvXmNHfsCt06vvByBVQqm+9WxMs+doEH/R09TwWQ==}
+    engines: {node: ^10.13.0 || ^12.13.0 || >=14.0.0}
+    peerDependencies:
+      '@babel/core': '>=7.11.0'
+      eslint: '>=7.5.0'
+    dependencies:
+      eslint: 7.32.0
+      eslint-scope: 5.1.0
+      eslint-visitor-keys: 1.3.0
+      semver: 6.3.0
     dev: true
 
   /@babel/generator/7.16.7:
@@ -339,14 +346,6 @@ packages:
       '@babel/helper-validator-identifier': 7.16.7
       chalk: 2.4.2
       js-tokens: 4.0.0
-    dev: true
-
-  /@babel/parser/7.11.5:
-    resolution: {integrity: sha512-X9rD8qqm695vgmeaQ4fvz/o3+Wk4ZzQvSHkDBgpYKxpD4qTAUm88ZKtHkVqIOsYFFbIQ6wQYhC6q7pjqVK0E0Q==}
-    engines: {node: '>=6.0.0'}
-    hasBin: true
-    dependencies:
-      '@babel/types': 7.16.7
     dev: true
 
   /@babel/parser/7.18.6:
@@ -1178,22 +1177,6 @@ packages:
       '@babel/types': 7.16.7
     dev: true
 
-  /@babel/traverse/7.11.5:
-    resolution: {integrity: sha512-EjiPXt+r7LiCZXEfRpSJd+jUMnBd4/9OUv7Nx3+0u9+eimMwJmG0Q98lw4/289JCoxSE8OolDMNZaaF/JZ69WQ==}
-    dependencies:
-      '@babel/code-frame': 7.16.7
-      '@babel/generator': 7.16.7
-      '@babel/helper-function-name': 7.16.7
-      '@babel/helper-split-export-declaration': 7.16.7
-      '@babel/parser': 7.18.6
-      '@babel/types': 7.16.7
-      debug: 4.3.4
-      globals: 11.12.0
-      lodash: 4.17.21
-    transitivePeerDependencies:
-      - supports-color
-    dev: true
-
   /@babel/traverse/7.16.7:
     resolution: {integrity: sha512-8KWJPIb8c2VvY8AJrydh6+fVRo2ODx1wYBU2398xJVq0JomuLBZmVQzLPBblJgHIGYG4znCpUZUZ0Pt2vdmVYQ==}
     engines: {node: '>=6.9.0'}
@@ -1210,14 +1193,6 @@ packages:
       globals: 11.12.0
     transitivePeerDependencies:
       - supports-color
-    dev: true
-
-  /@babel/types/7.11.5:
-    resolution: {integrity: sha512-bvM7Qz6eKnJVFIn+1LPtjlBFPVN5jNDc1XmN15vWe7Q3DPBufWWsLiIvUu7xW87uTG6QoggpIDnUgLQvPheU+Q==}
-    dependencies:
-      '@babel/helper-validator-identifier': 7.16.7
-      lodash: 4.17.21
-      to-fast-properties: 2.0.0
     dev: true
 
   /@babel/types/7.16.7:
@@ -2974,23 +2949,6 @@ packages:
       '@babel/core': ^7.0.0-0
     dependencies:
       '@babel/core': 7.16.7
-    dev: true
-
-  /babel-eslint/10.1.0_eslint@7.32.0:
-    resolution: {integrity: sha512-ifWaTHQ0ce+448CYop8AdrQiBsGrnC+bMgfyKFdi6EsPLTAWG+QfyDeM6OH+FmWnKvEq5NnBMLvlBUPKQZoDSg==}
-    engines: {node: '>=6'}
-    peerDependencies:
-      eslint: '>= 4.12.1'
-    dependencies:
-      '@babel/code-frame': 7.10.4
-      '@babel/parser': 7.11.5
-      '@babel/traverse': 7.11.5
-      '@babel/types': 7.11.5
-      eslint: 7.32.0
-      eslint-visitor-keys: 1.3.0
-      resolve: 1.17.0
-    transitivePeerDependencies:
-      - supports-color
     dev: true
 
   /babel-jest/24.9.0_@babel+core@7.16.7:
@@ -5340,6 +5298,14 @@ packages:
   /eslint-scope/4.0.3:
     resolution: {integrity: sha512-p7VutNr1O/QrxysMo3E45FjYDTeXBy0iTltPFNSqKAIfjDSXC+4dj+qfyuD8bfAXrW/y6lW3O76VaYNPKfpKrg==}
     engines: {node: '>=4.0.0'}
+    dependencies:
+      esrecurse: 4.3.0
+      estraverse: 4.3.0
+    dev: true
+
+  /eslint-scope/5.1.0:
+    resolution: {integrity: sha512-iiGRvtxWqgtx5m8EyQUJihBloE4EnYeGE/bz1wSPwJE6tZuJUtHlhqDM4Xj2ukE8Dyy1+HCZ4hE0fzIVMzb58w==}
+    engines: {node: '>=8.0.0'}
     dependencies:
       esrecurse: 4.3.0
       estraverse: 4.3.0
@@ -10368,12 +10334,6 @@ packages:
 
   /resolve/1.1.7:
     resolution: {integrity: sha512-9znBF0vBcaSN3W2j7wKvdERPwqTxSpCq+if5C0WoTCyV9n24rua28jeuQ2pL/HOf+yUe/Mef+H/5p60K0Id3bg==}
-    dev: true
-
-  /resolve/1.17.0:
-    resolution: {integrity: sha512-ic+7JYiV8Vi2yzQGFWOkiZD5Z9z7O2Zhm9XMaTxdJExKasieFCr+yXZ/WmXsckHiKl12ar0y6XiXDx3m4RHn1w==}
-    dependencies:
-      path-parse: 1.0.6
     dev: true
 
   /resolve/1.20.0:
