@@ -22,7 +22,7 @@ specifiers:
   vue: 2.7.16
   vue-router: 4.1.6
   vue-template-compiler: 2.7.16
-  vuex: 3.6.2
+  vuex: 4.1.0
 
 dependencies:
   axios: 1.23.0
@@ -31,7 +31,7 @@ dependencies:
   core-js: 3.52.0
   vue: 2.7.16
   vue-router: 4.1.6_vue@2.7.16
-  vuex: 3.6.2_vue@2.7.16
+  vuex: 4.1.0_vue@2.7.16
 
 devDependencies:
   '@vue/babel-preset-app': 4.5.19_core-js@3.52.0+vue@2.7.16
@@ -12134,11 +12134,12 @@ packages:
       '@vue/compiler-sfc': 2.7.16
       csstype: 3.1.0
 
-  /vuex/3.6.2_vue@2.7.16:
-    resolution: {integrity: sha512-ETW44IqCgBpVomy520DT5jf8n0zoCac+sxWnn+hMe/CzaSejb/eVw2YToiXYX+Ex/AuHHia28vWTq4goAexFbw==}
+  /vuex/4.1.0_vue@2.7.16:
+    resolution: {integrity: sha512-hmV6UerDrPcgbSy9ORAtNXDr9M4wlNP4pEFKye4ujJF8oqgFFuxDCdOLS3eNoRTtq5O3hoBDh9Doj1bQMYHRbQ==}
     peerDependencies:
-      vue: ^2.0.0
+      vue: ^3.2.0
     dependencies:
+      '@vue/devtools-api': 6.4.5
       vue: 2.7.16
     dev: false
 
