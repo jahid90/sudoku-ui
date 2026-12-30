@@ -1,12 +1,66 @@
 {
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "config:base"
+    "config:recommended"
   ],
   "packageRules": [
     {
+      "description": "Automerge non-0.x minor and patch updates",
       "matchUpdateTypes": ["minor", "patch"],
       "matchCurrentVersion": "!/^0/",
       "automerge": true
+    },
+    {
+      "description": "Group coupled Vue, Vue CLI, router, Vuex, and BootstrapVue updates",
+      "matchDatasources": ["npm"],
+      "matchPackageNames": [
+        "vue",
+        "vue-template-compiler",
+        "vue-router",
+        "vuex",
+        "bootstrap-vue",
+        "@vue/test-utils",
+        "@vue/babel-preset-app",
+        "/^@vue\\/cli-/",
+        "/^@vue\\/compiler-/"
+      ],
+      "groupName": "Vue ecosystem",
+      "groupSlug": "vue-ecosystem"
+    },
+    {
+      "description": "Group coupled ESLint, Vue ESLint config/plugin, and ESLint parser updates",
+      "matchDatasources": ["npm"],
+      "matchPackageNames": [
+        "eslint",
+        "/^eslint-/",
+        "/^@eslint\\//",
+        "/^@vue\\/eslint-config-/",
+        "babel-eslint",
+        "@babel/eslint-parser",
+        "prettier"
+      ],
+      "groupName": "ESLint ecosystem",
+      "groupSlug": "eslint-ecosystem"
+    },
+    {
+      "description": "Group coupled Jest and Babel updates",
+      "matchDatasources": ["npm"],
+      "matchPackageNames": [
+        "jest",
+        "/^jest-/",
+        "/^@jest\\//",
+        "babel-jest",
+        "vue-jest",
+        "@vue/vue2-jest",
+        "@vue/vue3-jest",
+        "babel-core",
+        "/^babel-preset-/",
+        "/^babel-plugin-/",
+        "/^@babel\\//",
+        "!@babel/eslint-parser"
+      ],
+      "groupName": "Jest and Babel ecosystem",
+      "groupSlug": "jest-babel-ecosystem"
     }
   ]
 }
