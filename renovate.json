@@ -61,6 +61,11 @@
       ],
       "groupName": "Jest and Babel ecosystem",
       "groupSlug": "jest-babel-ecosystem"
+    },
+    {
+      "description": "Pin Node.js to 16.x matching CI until Vue 3 migration",
+      "matchPackageNames": ["node", "docker.io/library/node"],
+      "allowedVersions": "<17"
     }
   ]
 }
